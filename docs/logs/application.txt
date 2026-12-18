@@ -23317,3 +23317,43 @@ Importancia de características:
 2026-12-17 05:04:17,650 - DataCollector - INFO - Modelo cargado exitosamente
 2026-12-17 05:04:17,657 - DataCollector - INFO - Última predicción de volatilidad: 39.9191 para la fecha 2026-12-15 00:00:00
 2026-12-17 05:04:17,661 - DataCollector - INFO - Predicciones guardadas en 'predictions.csv'
+2026-12-18 04:31:23,202 - DataCollector - INFO - Ruta del modelo configurada en: src/palladium/static/models/palladium_model.pkl
+2026-12-18 04:31:23,202 - DataCollector - INFO - Descargando datos históricos del paladio...
+2026-12-18 04:31:23,628 - DataCollector - INFO - Datos descargados correctamente.
+2026-12-18 04:31:23,650 - DataCollector - INFO - Datos enriquecidos exitosamente con KPIs
+2026-12-18 04:31:23,653 - DataCollector - INFO - Guardando datos en la base de datos SQLite...
+2026-12-18 04:31:23,660 - DataCollector - INFO - Datos guardados en la base de datos correctamente.
+2026-12-18 04:31:23,660 - DataCollector - INFO - Guardando datos en el archivo CSV...
+2026-12-18 04:31:23,666 - DataCollector - INFO - Datos guardados en el archivo CSV correctamente.
+2026-12-18 04:31:23,673 - DataCollector - INFO - Datos preparados exitosamente para predicción de volatilidad
+2026-12-18 04:31:25,657 - DataCollector - INFO - Ruta del modelo configurada en: src/palladium/static/models/palladium_model.pkl
+2026-12-18 04:31:25,657 - DataCollector - INFO - Descargando datos históricos del paladio...
+2026-12-18 04:31:25,877 - DataCollector - INFO - Datos descargados correctamente.
+2026-12-18 04:31:25,899 - DataCollector - INFO - Datos enriquecidos exitosamente con KPIs
+2026-12-18 04:31:25,901 - DataCollector - INFO - Guardando datos en la base de datos SQLite...
+2026-12-18 04:31:25,908 - DataCollector - INFO - Datos guardados en la base de datos correctamente.
+2026-12-18 04:31:25,908 - DataCollector - INFO - Guardando datos en el archivo CSV...
+2026-12-18 04:31:25,914 - DataCollector - INFO - Datos guardados en el archivo CSV correctamente.
+2026-12-18 04:31:25,920 - DataCollector - INFO - Datos preparados exitosamente para predicción de volatilidad
+2026-12-18 04:31:25,920 - DataCollector - INFO - Iniciando entrenamiento del modelo...
+2026-12-18 04:31:26,071 - DataCollector - INFO - Intentando guardar modelo en: src/palladium/static/models/palladium_model.pkl
+2026-12-18 04:31:26,075 - DataCollector - INFO - Modelo guardado exitosamente en src/palladium/static/models/palladium_model.pkl (Tamaño: 1436.70 KB)
+2026-12-18 04:31:26,087 - DataCollector - INFO - Modelo entrenado. R2: 0.9522, MSE: 40.5407
+2026-12-18 04:31:26,091 - DataCollector - INFO - 
+Importancia de características:
+       feature  importance
+9   price_ma20    0.678570
+6  volume_ma20    0.108341
+5   volume_ma5    0.104709
+8    price_ma5    0.049191
+2         high    0.019290
+1         open    0.011399
+3          low    0.011260
+0        close    0.009689
+4       volume    0.005625
+7  price_range    0.001926
+2026-12-18 04:31:26,093 - DataCollector - INFO - Modelo entrenado exitosamente
+2026-12-18 04:31:26,093 - DataCollector - INFO - Realizando predicciones...
+2026-12-18 04:31:26,097 - DataCollector - INFO - Modelo cargado exitosamente
+2026-12-18 04:31:26,105 - DataCollector - INFO - Última predicción de volatilidad: 37.1305 para la fecha 2026-12-16 00:00:00
+2026-12-18 04:31:26,109 - DataCollector - INFO - Predicciones guardadas en 'predictions.csv'
